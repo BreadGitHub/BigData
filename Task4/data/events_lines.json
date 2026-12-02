@@ -1,0 +1,5 @@
+{"event_id": 5, "user_id": 12, "event_time": "2024-01-05 11:45:00", "event_type": "scroll", "page": "/product/102"}
+{"event_id": 6, "user_id": 13, "event_time": "2024-01-05 12:05:00", "event_type": "add_to_cart", "page": "/product/103"}
+{"event_id": 7, "user_id": 13, "event_time": "2024-01-05 12:30:00", "event_type": "purchase", "page": "/cart"}
+
+// Не трогать.

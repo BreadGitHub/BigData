@@ -1,0 +1,5 @@
+[
+    {"event_id": 4, "user_id": 12, "event_type": "view", "timestamp": "2024-01-12 09:00:00"},
+    {"event_id": 5, "user_id": 13, "event_type": "add_to_cart", "timestamp": "2024-01-15 18:35:00"},
+    {"event_id": 6, "user_id": 13, "event_type": "purchase", "timestamp": "2024-01-15 18:40:00"}
+]
